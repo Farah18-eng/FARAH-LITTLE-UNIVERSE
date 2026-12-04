@@ -2623,21 +2623,23 @@ body.contact-body {
 @media (max-width:800px) { .digital-letter-layout { grid-template-columns:1fr; padding:18px; } .digital-letter-copy { padding:12px 8px; } .letter-art-panel { min-height:370px; } }
 @media (prefers-reduced-motion:reduce) { .letter-orbit,.letter-star { animation:none!important; } .letter-envelope,.envelope-flap,.envelope-letter { transition:none!important; } }
 
-/* FIX: WRITE TO FARAH CLICKABLE */
+/* WRITE TO FARAH - CLICK FIX */
 
-.letter-art-panel {
-    position: relative;
-}
-
-.letter-compose-button {
+.letter-art-panel .letter-compose-button {
     position: relative !important;
-    z-index: 100 !important;
+    z-index: 9999 !important;
+    display: inline-flex !important;
     pointer-events: auto !important;
     cursor: pointer !important;
-    display: inline-flex !important;
+    text-decoration: none !important;
 }
 
-.letter-mail-note {
-    position: relative;
-    z-index: 10;
+.letter-art-panel .letter-orbit,
+.letter-art-panel .letter-star,
+.letter-art-panel .letter-envelope {
+    pointer-events: none;
+}
+
+.letter-art-panel {
+    isolation: isolate;
 }
