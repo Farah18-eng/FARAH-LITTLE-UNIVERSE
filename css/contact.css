@@ -2622,3 +2622,22 @@ body.contact-body {
 .letter-mail-note { max-width:300px; margin:12px 15px 0; color:#91a1c5; font-size:9px; line-height:1.6; text-align:center; }
 @media (max-width:800px) { .digital-letter-layout { grid-template-columns:1fr; padding:18px; } .digital-letter-copy { padding:12px 8px; } .letter-art-panel { min-height:370px; } }
 @media (prefers-reduced-motion:reduce) { .letter-orbit,.letter-star { animation:none!important; } .letter-envelope,.envelope-flap,.envelope-letter { transition:none!important; } }
+
+/* FIX: WRITE TO FARAH CLICKABLE */
+
+.letter-art-panel {
+    position: relative;
+}
+
+.letter-compose-button {
+    position: relative !important;
+    z-index: 100 !important;
+    pointer-events: auto !important;
+    cursor: pointer !important;
+    display: inline-flex !important;
+}
+
+.letter-mail-note {
+    position: relative;
+    z-index: 10;
+}
